@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./ohhdotts-novaris-banner-B.png" alt="Ohhdotts Novaris — Problem → solution, software-first" width="100%" />
+</p>
+
 # Ohhdotts Novaris
 
 **Problem → solution, software-first.**
