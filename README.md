@@ -8,6 +8,10 @@
 
 I'm Iyanu Oluwagbemiro, founder of Ohhdotts Novaris in Lagos, Nigeria, working with clients worldwide. I help businesses turn problems into working software and media — starting with the software, then the design and content around it.
 
+## Latest project
+
+🧾 **[InvoiceFlow](https://github.com/ohhdottsnovaris/invoiceflow)** — Problem: freelancers waste time making invoices by hand → Solution: a free invoice generator with live totals, tax, multi-currency, and print/PDF.
+
 ## What I do
 
 - **Software engineering** — web apps and tools built to solve a specific business problem
